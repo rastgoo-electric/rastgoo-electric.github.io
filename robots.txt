@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rastgoo-electric.github.io/sitemap.xml
